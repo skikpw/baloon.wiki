@@ -32,3 +32,5 @@ przypomniane komendy linuksowe:
 * less - do wyswietlania i scrollowania
 * screen - przydatne obudowanie shella
 * i2ctools - pakiet do zarzadzania i2c
+
+Badania analogowego czujnika wilgotności: wyjęty zbędny rezystor Minimalnego Obciążenia 100 kohm - wejscie przetwornika ma wiekszą rezystancje
