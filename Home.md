@@ -1,21 +1,34 @@
 Welcome to the baloon wiki!
+
 31.03.2017
+
 Konfiguracja pololu pod rpi:
+
 postęp:
+
 skonfigurowane i2c
+
 https://wiki.archlinux.org/index.php/Raspberry_Pi#I2C
+
 http://elinux.org/RPi_Tutorial_EGHS%3aCommunicating_With_Other_Micro-controllers
+
 http://skpang.co.uk/blog/archives/575
+
 pobrany przyklad ze strony:
+
 https://www.pololu.com/product/2470
+
 https://github.com/DavidEGrayson/minimu9-ahrs/wiki
 
 problem z kompilacją: linkowanie biblioteki eigen (macierze/wektory):
-https://bitbucket.org/eigen/eigen/src/525f03452c37a400bcc4df194950fa97aa61936a/INSTALL?at=default&fileviewer=file-view-default
+
+https://bitbucket.org/eigen/eigen/src/525f03452c37a400bcc4df194950fa97aa61936a/INSTALL?at=default&fileviewer=file-
+view-default
 
 przypomniane komendy linuksowe:
-pkg-file - wyswietla co zostalo zainstalowane przez pakiet pkg-file *pakiet* -l
-ldconfig - wyswietla skompilowane biblioteki
-less - do wyswietlania i scrollowania
-screen - przydatne obudowanie shella
-i2ctools - pakiet do zarzadzania i2c
+
+* pkg-file - wyswietla co zostalo zainstalowane przez pakiet pkg-file *pakiet* -l
+* ldconfig - wyswietla skompilowane biblioteki
+* less - do wyswietlania i scrollowania
+* screen - przydatne obudowanie shella
+* i2ctools - pakiet do zarzadzania i2c
