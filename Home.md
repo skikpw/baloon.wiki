@@ -10,6 +10,8 @@ skonfigurowane i2c
 
 http://blog.davidegrayson.com/2012/11/orientation-sensing-with-raspberry-pi.html
 
+http://blog.davidegrayson.com/2012/11/orientation-sensing-with-raspberry-pi.html
+
 https://wiki.archlinux.org/index.php/Raspberry_Pi#I2C
 
 http://elinux.org/RPi_Tutorial_EGHS%3aCommunicating_With_Other_Micro-controllers
