@@ -38,3 +38,6 @@ przypomniane komendy linuksowe:
 * i2ctools - pakiet do zarzadzania i2c
 
 Badania analogowego czujnika wilgotności: wyjęty zbędny rezystor Minimalnego Obciążenia 100 kohm - wejscie przetwornika ma wiekszą rezystancje
+
+07.04.2017
+http://www.raspberry-projects.com/pi/category/programming-in-c/i2c
