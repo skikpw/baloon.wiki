@@ -24,6 +24,7 @@ https://www.pololu.com/product/2470
 
 https://github.com/DavidEGrayson/minimu9-ahrs/wiki
 
+
 problem z kompilacją: linkowanie biblioteki eigen (macierze/wektory):
 
 https://bitbucket.org/eigen/eigen/src/525f03452c37a400bcc4df194950fa97aa61936a/INSTALL?at=default&fileviewer=file-
@@ -41,3 +42,12 @@ Badania analogowego czujnika wilgotności: wyjęty zbędny rezystor Minimalnego 
 
 07.04.2017
 http://www.raspberry-projects.com/pi/category/programming-in-c/i2c
+
+
+08.04.2017
+
+Krótkie googlowanie błędu "linkowania" dało znakomite artykuły o i2c:
+
+http://stackoverflow.com/questions/25159064/why-are-i2c-smbus-function-not-available-i2c-embedded-linux 
+
+https://www.kernel.org/doc/Documentation/i2c/dev-interface
