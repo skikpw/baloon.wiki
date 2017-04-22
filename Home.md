@@ -51,3 +51,8 @@ Krótkie googlowanie błędu "linkowania" dało znakomite artykuły o i2c:
 http://stackoverflow.com/questions/25159064/why-are-i2c-smbus-function-not-available-i2c-embedded-linux 
 
 https://www.kernel.org/doc/Documentation/i2c/dev-interface
+
+22.04.2017
+
+Adres Ip routera z poziomu sieci IRE: 192.168.111.26
+więc da się połączyć PCtem kołowym z RPI zero.
