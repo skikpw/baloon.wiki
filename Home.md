@@ -56,3 +56,6 @@ https://www.kernel.org/doc/Documentation/i2c/dev-interface
 
 Adres Ip routera z poziomu sieci IRE: 192.168.111.26
 więc da się połączyć PCtem kołowym z RPI zero.
+
+Artykuł o przerwaniach w RPI:
+http://www.science.smith.edu/dftwiki/index.php/Tutorial:_Interrupt-Driven_Event-Counter_on_the_Raspberry_Pi
