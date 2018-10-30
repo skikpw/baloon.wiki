@@ -59,3 +59,5 @@ więc da się połączyć PCtem kołowym z RPI zero.
 
 Artykuł o przerwaniach w RPI:
 http://www.science.smith.edu/dftwiki/index.php/Tutorial:_Interrupt-Driven_Event-Counter_on_the_Raspberry_Pi
+Hardware PWM w Raspberry (zastępuje audio):
+http://www.hertaville.com/rpipwm.html
